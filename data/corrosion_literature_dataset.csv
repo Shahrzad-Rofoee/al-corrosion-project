@@ -1,0 +1,19 @@
+source_id,source_short,alloy,condition,Fe_wt_pct,Mn_wt_pct,Mn_Fe_ratio,scrap_or_EOL_pct,dominant_Fe_phase,phase_morphology_note,Epit_V_AgAgCl,corrosion_result_qualitative,notes
+1,Piatkowski2025,AlSi10MnMg,recycled_50pct_scrap,0.32,,,50,,baseline scrap composition,,,Fe rises with scrap content
+1,Piatkowski2025,AlSi10MnMg,recycled_75pct_scrap,0.70,,,75,beta_Al5FeSi,pre-eutectic beta needles reported from Fe~0.45pct,,,UTS/YS drop ~16pct at 75pct scrap
+2,BirbilisBuchheit2005,various_Al_alloys,intermetallic_survey,,,,,various,electrochemical potential survey of common Al intermetallics,,,reference baseline table for galvanic index calc
+3,Ando2023,AlSi10MnMg-T7,secondary_variable_EOL,,,,,beta_Al5FeSi,increased EOL raises localized corrosion susceptibility (initiation-dominated),,worse_with_more_EOL,vacuum-assisted HPDC casting
+4,Berlanga2019,AlSi10MnMg(Fe),secondary,,,,,,,-0.675,no_significant_difference_vs_primary,measured across multiple wall thicknesses
+5,DeRosa2025,AlSi10MnMg_EN_AB_43500,primary_P,,,,0,beta_Al5FeSi,thinner beta needles in primary,,,automotive structural component
+5,DeRosa2025,AlSi10MnMg_EN_AB_43500,high_recycled_HR,,,,high,beta_Al5FeSi,thicker/coarser beta needles in HR,,,same alloy as above; HR condition
+6,MMTA2026,AlSi10MnMg,high_recycled,0.19,0.40,0.475,,beta_and_alpha_mix,Scheil-Gulliver simulated composition near Mn/Fe critical threshold,,,near-threshold case for hypothesis test
+7,AndoEOL_Aural2,AlSi10Mg_Aural2,HPVADC_EOL_0pct,,,,0,,baseline,,,4-level EOL dose-response dataset
+7,AndoEOL_Aural2,AlSi10Mg_Aural2,HPVADC_EOL_40pct,,,,40,,,,,
+7,AndoEOL_Aural2,AlSi10Mg_Aural2,HPVADC_EOL_75pct,,,,75,,,,,
+7,AndoEOL_Aural2,AlSi10Mg_Aural2,HPVADC_EOL_90pct,,,,90,,,,worse_with_more_EOL,highest EOL level tested
+8,MnCrModifier2025,recycled_Al_Si,Mn_Fe_below_0.5,,,0.4,,beta_Al5FeSi,needle-like beta dominant below threshold,,,threshold study
+8,MnCrModifier2025,recycled_Al_Si,Mn_Fe_at_or_above_0.5,,,0.6,,alpha_AlFeMnSi,blocky Chinese-script alpha increases at or above threshold,,,threshold study
+9,USPTO_diecast,structural_die_cast_Al,industry_standard,0.45,0.225,0.5,,,industry standard Fe:Mn=2 ratio for Fe above 0.45pct,,,patent industrial literature
+10,Materials2024_FePhase,eutectic_AlSi,no_Mn_added,,0,0,,beta_Al5FeSi,beta length up to 655.66 micron; aspect ratio up to 84.05 without Mn,,,quantitative morphology data
+11,NRC_Canada_overview,Al-Si_alloys,cooling_10K_s,,,,,beta_Al5FeSi,optimal Mn threshold shifts with cooling rate; compared 10K per s vs 20K per s,,,mechanistic review
+12,DivaPortal_review,cast_Al_alloys,mechanism_review,,,,,beta_Al5FeSi_and_alpha_AlFeMnSi,beta cathodic relative to Al matrix; alpha less cathodic,,,general galvanic mechanism basis
